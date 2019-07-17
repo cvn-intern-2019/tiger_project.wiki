@@ -6,7 +6,7 @@
 app.METHOD(path,handler)
 app: instance of express
 
-post: request method(`get()`,`post()`,`put()`,`delete()`).
+post: request method(`get()`,`post()`,`put()`,`delete()`),...
 
 path: describe the url this route will handle. It could be string or regex pattern
 
@@ -15,7 +15,7 @@ path: describe the url this route will handle. It could be string or regex patte
 
 
 ### Application middleware: this middleware will be run on any request to server.
-To regist application middleware, 
+To regist application middleware, on the app.js
 
 ```
 //application middleware
@@ -29,7 +29,7 @@ app.use(log);
 ```
 
 ### Route middleware: this middleware will be run on a specified middleware.
-To regist route middleware
+To regist route middleware:
 
 ```
 //application middleware
