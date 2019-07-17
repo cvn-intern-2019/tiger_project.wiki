@@ -1,7 +1,7 @@
 ## What is express?
 > Express is a minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications.
 
-##Handling request
+## Handling request
 
 app.METHOD(path,handler)
 app: instance of express
@@ -10,11 +10,11 @@ post: request method(`get()`,`post()`,`put()`,`delete()`).
 
 path: describe the url this route will handle. It could be string or regex pattern
 
-##Middleware
+## Middleware
 > Middleware functions are functions that have access to the request object (req), the response object (res), and the next function in the application’s request-response cycle. The next function is a function in the Express router which, when invoked, executes the middleware succeeding the current middleware.
 
 
-###Application middleware: this middleware will be run on any request to server.
+### Application middleware: this middleware will be run on any request to server.
 To regist application middleware, 
 
 ```
@@ -28,7 +28,7 @@ var log = (req,res,next)=>{
 app.use(log);
 ```
 
-###Route middleware: this middleware will be run on a specified middleware.
+### Route middleware: this middleware will be run on a specified middleware.
 To regist route middleware
 
 ```
@@ -42,7 +42,7 @@ var logForIndex = (req,res,next)=>{
 router.use(logForIndex);
 ```
 
-###Error handling middleware: to handle error with request. 
+### Error handling middleware: to handle error with request. 
 To notify the server that this is error handling middleware, you need to pass 4 object as parameter (error,req,res,next())
 Must be called after all other app.use() and routes calls. Meanwhile, this is the last middleware in the request handling process!
 
@@ -71,7 +71,7 @@ You can use the express.static middleware to serve static files, including your 
 app.use(express.static(path.join(__dirname, 'public')));
 ```
 
-##Rendering data
+## Rendering data
 Template engines (referred to as "view engines" by Express) allow you to specify the structure of an output document in a template, using placeholders for data that will be filled in when a page is generated.
 To set view engine & set view folder.
 ```
