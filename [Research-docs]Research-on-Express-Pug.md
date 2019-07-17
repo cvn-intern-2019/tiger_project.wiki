@@ -44,7 +44,8 @@ router.use(logForIndex);
 
 ### Error handling middleware: to handle error with request. 
 To notify the server that this is error handling middleware, you need to pass 4 object as parameter (error,req,res,next())
-Must be called after all other app.use() and routes calls. Meanwhile, this is the last middleware in the request handling process!
+
+Error handling middleware must be called after all other app.use() and routes calls. Meanwhile, this is the last middleware in the request handling process!
 
 An example:
 
