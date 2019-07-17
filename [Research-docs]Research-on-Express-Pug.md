@@ -4,6 +4,7 @@
 ## Handling request
 
 app.METHOD(path,handler)
+
 app: instance of express
 
 post: request method(`get()`,`post()`,`put()`,`delete()`),...
