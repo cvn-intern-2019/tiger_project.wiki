@@ -9,5 +9,7 @@
   - **Specification**
     - [Login page](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpecs%5D-Login-page)
     - [Manage Profile](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpec%5D-Manage-profile)
+    - [Enter Lounge](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpecs%5D-Enter-Lounge)
+    - [Create Room](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpecs%5D-Create-Room)
 - **Initialize**
 - **Database**
