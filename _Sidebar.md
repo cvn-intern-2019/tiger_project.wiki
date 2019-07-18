@@ -1,4 +1,6 @@
 - Home
 - Pages
+  - Research documents
+  - Specs
 - Initialize
 - Database
