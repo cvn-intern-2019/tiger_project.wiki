@@ -53,7 +53,7 @@ This is the page (just change the form) when user click Register button. User ne
 - When user access this page:
   - If the user successfully registered, user will be redirected to login page.
 - Item-1: when user has a fail register, item-1 will be shown to prompt user check to the register information.
-- Item-4: When user click on, register information will be sent to server.
+- Item-4: When user click on, register information will be sent to server (use Ajax).
   - If username isn't existed and password matched with confirm password, user will be redirected to login page.
   - If username already exists or password not matched with confirm password, user will be ask to re-check and enter correct register information.
   - If user provide only 1 of 3 field or nothing, user will be prompted to add missing fields. 
