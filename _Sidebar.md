@@ -12,5 +12,7 @@
     - [Enter Lounge](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpecs%5D-Enter-Lounge)
     - [Create Room](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpecs%5D-Create-Room)
     - [View Playing History](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpecs%5D-View-Playing-History)
+    - [Add friend](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpecs%5D-View-friend's-profile---Add-friend)
+
 - **Initialize**
 - **Database**
