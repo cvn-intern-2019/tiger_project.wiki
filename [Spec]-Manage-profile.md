@@ -40,14 +40,21 @@ GET /profile
 # Edit profile
 ![](https://user-images.githubusercontent.com/23550412/61434899-6b61bc80-a961-11e9-8c48-201592f6a589.jpg)
 ### Summary
+
 **Item description**
 
 Item 1: Details information panel
+
 Item 2: Avatar image area
+
 Item 3: Change avatar button
+
 Item 4: Error panel
+
 Item 5: User information update form
+
 Item 6: Apply change inputs
+
 
 **Operations**
 
