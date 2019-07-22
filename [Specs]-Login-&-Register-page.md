@@ -21,9 +21,10 @@ Besides, user can access to register page to register account and redirect to ac
 - Item-4: When user click on, login information will be sent for authentication.
   - If username and password matched, user will be redirected to Lounge page.
   - If username and password mismatched, user will be ask to re-check and enter correct login information.
-  - If user provide only 1 of 2 field or nothing, user will be prompted to add missing fields. 
+  - If user provide data, user will be prompted like this.  
 
-  ![notify](https://i.imgur.com/ihp998g.png)
+![image](https://user-images.githubusercontent.com/43347998/61619033-425e6600-ac98-11e9-81f5-fda3578fc83f.png)
+
 - Item-5: When user click on, user will be redirected to Regain password page.
 - Item-6: When user click on, user will be redirected to Register page.
 ### Schema, data
