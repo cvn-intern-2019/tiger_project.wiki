@@ -1,7 +1,7 @@
 # Specification
 ## Login
 ### Prototype
-![loginpage](https://i.imgur.com/CQh7N1e.jpg)
+![image](https://user-images.githubusercontent.com/43347998/61618986-28248800-ac98-11e9-9285-71dba2e17ed8.png)
 ### Summary
 This is the first page when user in website. User need to enter username and password then press Enter or click on Login button to login to the site. 
 
