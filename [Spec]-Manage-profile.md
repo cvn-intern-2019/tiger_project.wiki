@@ -103,10 +103,11 @@ POST /profile/edit
 
 ##Check list
 
-| avatar | password | retypepassword | birthday | Expect |
-|---------|----------|----------------|----------|-----------------------------------------------------------------------------------------|
-| Valid | Valid | Match | Valid | redirect /profile |
-| Any | Any | Mismatch | Any | add error on Item 4:Retyped Password must match with password. |
-| Invalid | Any | Any | Any | generate error showed in Item 4: Avatar must be .png .jpeg image. |
-| Any | Invalid | Any | Any | generate error showed in Item 4: Number of characters in password must between 8 and 15 |
+| avatar | password | retypepassword | birthday | phone | Expect |
+|---------|----------|----------------|----------|---------|-----------------------------------------------------------------------------------------|
+| Valid | Valid | Match | Valid | Any | redirect /profile |
+| Any | Any | Mismatch | Any | Any | add error on Item 4:Retyped Password must match with password. |
+| Invalid | Any | Any | Any | Any | generate error showed in Item 4: Avatar must be .png .jpeg image. |
+| Any | Invalid | Any | Any | Any | generate error showed in Item 4: Number of characters in password must between 8 and 15 |
+| Any | Any | Any | Any | Invalid | generate error showed in Item 4: All character in phone must be number. |
 
