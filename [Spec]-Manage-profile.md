@@ -76,6 +76,7 @@ FindByIdAndUpdate()
 ### Parameters of request
 
 GET /profile/edit
+
 POST /profile/edit
 
 | Change Type | Parameters | Value | Note |  |
