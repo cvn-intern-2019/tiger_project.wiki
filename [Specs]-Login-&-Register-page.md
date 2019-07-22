@@ -39,7 +39,7 @@ Updating...
 | Add | password | String | Password of user |
 
 ## Register
-![register](https://imgur.com/sUXiuFb.jpg)
+![image](https://user-images.githubusercontent.com/43347998/61617321-a67f2b00-ac94-11e9-8478-e65d939367b9.png)
 ### Summary
 This is the page (just change the form) when user click Register button. User need to enter username, password and confirm password then press Enter or click on Register button to register account. User can back to login page by click "Login" link.
 ### Item descriptions
@@ -56,9 +56,10 @@ This is the page (just change the form) when user click Register button. User ne
 - Item-4: When user click on, register information will be sent to server (use Ajax).
   - If username isn't existed and password matched with confirm password, user will be redirected to login page.
   - If username already exists or password not matched with confirm password, user will be ask to re-check and enter correct register information.
-  - If user provide only 1 of 3 field or nothing, user will be prompted to add missing fields. 
+  - If user provide data, user will be prompted like this. 
 
-  ![notify](https://i.imgur.com/lZWg3Gd.png)
+![image](https://user-images.githubusercontent.com/43347998/61617463-eba35d00-ac94-11e9-984e-5023901b196d.png)
+
 - Item-5: When user click on, user will be redirected to login form.
 ### Schema, data
 Updating...
