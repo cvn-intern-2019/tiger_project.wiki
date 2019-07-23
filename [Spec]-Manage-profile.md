@@ -21,7 +21,7 @@ In this screen, you can view you register information. For user's security, pass
 * Item 10 : Password
 * Item 11 : Edit info button
 * Item 12 : Footer
-* Item 13 : Notification friends request
+* Item 13 : Notifications friends request
 * Item 14 : List friends request
 
 **Operations**
