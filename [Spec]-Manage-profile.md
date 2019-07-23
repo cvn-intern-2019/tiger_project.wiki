@@ -1,7 +1,7 @@
 # Specification
 
 # View profile
-![image](https://user-images.githubusercontent.com/32201095/61650415-def72700-acdd-11e9-8cbe-3a65a4a28fe7.png)
+![image](https://user-images.githubusercontent.com/51875768/61697486-8cf7e500-ad61-11e9-9f04-8f350923254e.png)
 ## Summary
 When a logged in user accesses url '/profile', server will get id from request session. Then searching for information from database and render the page.It contains basic personal infomation
 
@@ -21,6 +21,8 @@ In this screen, you can view you register information. For user's security, pass
 * Item 10 : Password
 * Item 11 : Edit info button
 * Item 12 : Footer
+* Item 13 : Notification friends request
+* Item 14 : List friends request
 
 **Operations**
 
