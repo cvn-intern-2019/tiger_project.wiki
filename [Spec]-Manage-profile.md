@@ -49,26 +49,40 @@ GET /profile
 
 
 # Edit profile
-![image](https://user-images.githubusercontent.com/32201095/61651363-f1726000-acdf-11e9-940e-6fefa8476460.png)
+![image]((https://user-images.githubusercontent.com/23550412/61725359-debc6180-ad99-11e9-924c-9fe1680a3a14.png)
 
 ### Summary
 This is screen when user click on edit button(profile page). And now user can edit some personal infomation(email, phone, dob, image..)
 
 **Item description**
-Item 1-> 12 : the same with profile page
-Item 13 :  Type password again input
-Item 14 : Change avatar button
+Item 1. User actions dropdown
+Item 2. View profile option
+Item 3. View history option
+Item 4. Sign out option
+Item 5. Avatar area
+Item 6. Username
+Item 7. Email
+Item 8. Phone
+Item 9. Birthday
+Item 10 Current password input
+Item 10 New password input
+Item 12 Retype new password input
+Item 13 Apply change button
+Item 14 change image button.(only appear when hovering at Item 5 
+Item 15 error panel.( only appear when having errors.
+Item 16. footer
 
 **Operations**
 
 * When user click on Item 14, user will choose avatar from his PC, and Item 14 will be updated
-* When user change any input(8,9,10,13)
+* When user change any input(8,9,10,,11,12,13)
   * Phone: must contains number only. If not, browser will announce error 
-  * Birthday: must be date. If not, browser will announce error 
-  * Password: must be a string contains 8 to 15 characters. If not, browser will announce error on 
+  * Birthday: is a date
+  * Current password: required. If not browser will announce error by itself.
+  * New Password: must be a string contains 8 to 15 characters. If not, browser will announce error on 
   * Retype password: this input only appear when user change on Password input. Value of this input must match with password input. If not, browser will announce error 
-* When user click on Item 11,if there is no errors, all inputs  will be submit. 
-  * If there is any error new info can not update
+* When user click on Item 13,if there is no errors, all inputs  will be submit. 
+  * If there is any error new info, redirect back with errors.
   * If the update process is successful, you will be redirect to ‘/profile’.
 
 ## Internal specification
