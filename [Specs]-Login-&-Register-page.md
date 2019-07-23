@@ -89,7 +89,7 @@ Updating...
 | Any | _Empty_ | Ask user to fill |
 | **Invalid** | Any | `Login` page with wrong format notification |
 | Any | **Invalid** | `Login` page with wrong format notification |
-| **Valid/Semi-valid** | **Mismatch** | `Login` page with mismatch notification |
+| **Valid** | **Mismatch** | `Login` page with mismatch notification |
 | **Valid** | **Match** | Redirect to `Lounge page` |
 ## Register
 | Username | Email | Password | Confirm password | Expectation response |
@@ -103,5 +103,5 @@ Updating...
 | Any | **Invalid** | Any | Any | `Register` page with wrong format notification |
 | Any | Any | **Invalid** | Any | `Register` page with wrong format notification |
 | Any | Any | Any | **Invalid** | `Register` page with wrong format notification |
-| **Valid/Semi-valid** | **Valid/Semi-valid** | **Valid/Semi-valid** | **Mismatch** | `Register` page with mismatch notification |
+| **Valid** | **Valid** | **Valid** | **Mismatch** | `Register` page with mismatch notification |
 | **Valid** | **Valid** | **Match** | **Match** | Redirect to `Login page` |
