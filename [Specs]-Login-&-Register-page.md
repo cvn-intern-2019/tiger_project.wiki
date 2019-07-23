@@ -28,7 +28,7 @@ Besides, user can access to register page to register account and redirect to ac
 - Item-5: When user click on, user will be redirected to Regain password page.
 - Item-6: When user click on, user will be redirected to Register page.
 ### Schema, data
-Updating...
+- Users
 ### Parameters of request:
 - List
   - POST /login
