@@ -62,7 +62,7 @@ This is the page (just change the form) when user click Register button. User ne
 
 - Item-7: When user click on, user will be redirected to login form.
 ### Schema, data
-Updating...
+- Users
 ### Parameters of request:
 - List
   - POST /register
