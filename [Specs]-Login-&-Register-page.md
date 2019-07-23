@@ -87,21 +87,21 @@ Updating...
 | _Empty_ | _Empty_ | Ask user to fill | 
 | _Empty_ | Any | Ask user to fill |
 | Any | _Empty_ | Ask user to fill |
-| **Invalid** | Any | `Login` page with wrong format notification |
-| Any | **Invalid** | `Login` page with wrong format notification |
+| **Invalid** | Any | `Login` page with `not exist account` notification |
+| Any | **Invalid** | `Login` page with `not exist account` notification |
 | **Valid** | **Mismatch** | `Login` page with mismatch notification |
 | **Valid** | **Match** | Redirect to `Lounge page` |
 ## Register
 | Username | Email | Password | Confirm password | Expectation response |
 |---|---|---|---|---|
-| _Empty_ | _Empty_ | _Empty_| _Empty_ | Ask user to fill | 
-| _Empty_ | Any | Any | Any | Ask user to fill |
-| Any | _Empty_ | Any | Any | Ask user to fill |
-| Any | Any | _Empty_ | Any | Ask user to fill |
-| Any | Any | Any | _Empty_ | Ask user to fill |
-| **Invalid** | Any | Any | Any | `Register` page with wrong format notification |
-| Any | **Invalid** | Any | Any | `Register` page with wrong format notification |
-| Any | Any | **Invalid** | Any | `Register` page with wrong format notification |
-| Any | Any | Any | **Invalid** | `Register` page with wrong format notification |
+| _Empty_ | _Empty_ | _Empty_| _Empty_ | `Register` form with `invalid username` notification | 
+| _Empty_ | Any | Any | Any | `Register` form with `invalid username` notification |
+| Any | _Empty_ | Any | Any | `Register` form with `invalid email` notification |
+| Any | Any | _Empty_ | Any | `Register` form with `invalid password` notification |
+| Any | Any | Any | _Empty_ | `Register` form with `invalid password` notification |
+| **Invalid** | Any | Any | Any | `Register` form with wrong format notification |
+| Any | **Invalid** | Any | Any | `Register` form with wrong format notification |
+| Any | Any | **Invalid** | Any | `Register` form with wrong format notification |
+| Any | Any | Any | **Invalid** | `Register` form with wrong format notification |
 | **Valid** | **Valid** | **Valid** | **Mismatch** | `Register` page with mismatch notification |
-| **Valid** | **Valid** | **Match** | **Match** | Redirect to `Login page` |
+| **Valid** | **Valid** | **Match** | **Match** | `Register` form with `successful` notification |
