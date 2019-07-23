@@ -1,11 +1,11 @@
 # Specification
 ## Prototype
-![image](https://user-images.githubusercontent.com/32201095/61647971-b0c31880-acd8-11e9-8c13-2b595d67fabd.png)
+![image](https://user-images.githubusercontent.com/51875768/61703910-cda92b80-ad6c-11e9-9c67-d68a0f6dfc3a.png)
 ## Summary
 This is screen when user access to another friend's page. It contains basic info : username, avatar, email, phone ..
 If the user and this user are not friend, user can send a request for this one if want to be friend. And screen at this time like : 
 
-![image](https://user-images.githubusercontent.com/32201095/61648212-347d0500-acd9-11e9-92b4-be3256df8625.png)
+![image](https://user-images.githubusercontent.com/51875768/61703426-bc135400-ad6b-11e9-8e2d-23066b30aaa4.png)
 
 ### Item descriptions
 * Item 1 : User's account(dropdown button)
@@ -19,6 +19,8 @@ If the user and this user are not friend, user can send a request for this one i
 * Item 9 : Friend's DOB
 * Item 10 : Footer
 * Item 11 : Add friend button
+* Item 12 : Notifications friends request
+* Item 13 : List friends request
 ### Operations
 * Item 1 : A dropdown will be shown(item 2,3,4)
 * Item 2 : User profile page will be shown
