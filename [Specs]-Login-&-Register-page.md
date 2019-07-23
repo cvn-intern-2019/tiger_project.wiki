@@ -35,12 +35,11 @@ Updating...
 
 | Change type | Parameters | Value | Note |
 |---|---|---|---|
-| Add | csrfToken | String | Hidden CSRF token | 
 | Add | username | String | Username of user |
 | Add | password | String | Password of user |
 
 ## Register
-![image](https://user-images.githubusercontent.com/43347998/61617321-a67f2b00-ac94-11e9-8478-e65d939367b9.png)
+![image](https://user-images.githubusercontent.com/43347998/61687133-caea0e80-ad4b-11e9-887c-3174c2eb6e16.png)
 ### Summary
 This is the page (just change the form) when user click Register button. User need to enter username, password and confirm password then press Enter or click on Register button to register account. User can back to login page by click "Login" link.
 ### Item descriptions
@@ -54,14 +53,14 @@ This is the page (just change the form) when user click Register button. User ne
 - When user access this page:
   - If the user successfully registered, user will be redirected to login page.
 - Item-1: when user has a fail register, item-1 will be shown to prompt user check to the register information.
-- Item-4: When user click on, register information will be sent to server (use Ajax).
-  - If username isn't existed and password matched with confirm password, user will be redirected to login page.
-  - If username already exists or password not matched with confirm password, user will be ask to re-check and enter correct register information.
+- Item-6: When user click on, register information will be sent to server (use Ajax).
+  - If username or email isn't existed and password matched with confirm password, user will be redirected to login page.
+  - If username or email already exists or password not matched with confirm password, user will be ask to re-check and enter correct register information.
   - If user provide data, user will be prompted like this. 
 
-![image](https://user-images.githubusercontent.com/43347998/61617463-eba35d00-ac94-11e9-984e-5023901b196d.png)
+![image](https://user-images.githubusercontent.com/43347998/61687160-e2c19280-ad4b-11e9-9840-a08d71d684e3.png)
 
-- Item-5: When user click on, user will be redirected to login form.
+- Item-7: When user click on, user will be redirected to login form.
 ### Schema, data
 Updating...
 ### Parameters of request:
@@ -70,8 +69,8 @@ Updating...
 
 | Change type | Parameters | Value | Note |
 |---|---|---|---|
-| Add | csrfToken | String | Hidden CSRF token | 
 | Add | username | String | Username of user |
+| Add | email | String | Email of user
 | Add | password | String | Password of user |
 | Add | confirmPassword | String | Confirm password of user |
 
@@ -93,14 +92,16 @@ Updating...
 | **Valid/Semi-valid** | **Mismatch** | `Login` page with mismatch notification |
 | **Valid** | **Match** | Redirect to `Lounge page` |
 ## Register
-| Username | Password | Confirm password | Expectation response |
-|---|---|---|---|
-| _Empty_ | _Empty_ | _Empty_ | Ask user to fill | 
-| _Empty_ | Any | Any | Ask user to fill |
-| Any | _Empty_ | Any | Ask user to fill |
-| Any | Any | _Empty_ | Ask user to fill |
-| **Invalid** | Any | Any | `Register` page with wrong format notification |
-| Any | **Invalid** | Any | `Register` page with wrong format notification |
-| Any | Any | **Invalid** | `Register` page with wrong format notification |
-| **Valid/Semi-valid** | **Valid/Semi-valid** | **Mismatch** | `Register` page with mismatch notification |
-| **Valid** | **Match** | **Match** | Redirect to `Login page` |
+| Username | Email | Password | Confirm password | Expectation response |
+|---|---|---|---|---|
+| _Empty_ | _Empty_ | _Empty_| _Empty_ | Ask user to fill | 
+| _Empty_ | Any | Any | Any | Ask user to fill |
+| Any | _Empty_ | Any | Any | Ask user to fill |
+| Any | Any | _Empty_ | Any | Ask user to fill |
+| Any | Any | Any | _Empty_ | Ask user to fill |
+| **Invalid** | Any | Any | Any | `Register` page with wrong format notification |
+| Any | **Invalid** | Any | Any | `Register` page with wrong format notification |
+| Any | Any | **Invalid** | Any | `Register` page with wrong format notification |
+| Any | Any | Any | **Invalid** | `Register` page with wrong format notification |
+| **Valid/Semi-valid** | **Valid/Semi-valid** | **Valid/Semi-valid** | **Mismatch** | `Register` page with mismatch notification |
+| **Valid** | **Valid** | **Match** | **Match** | Redirect to `Login page` |
