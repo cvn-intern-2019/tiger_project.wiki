@@ -97,7 +97,7 @@ POST /profile/edit
 | Add | birthday | date |  |  |
 | Add | avatar | file |  |  |
 
-##Check list
+## Check list
 
 | avatar | password | retypepassword | birthday | phone | Expect |
 |---------|----------|----------------|----------|---------|-----------------------------------------------------------------------------------------|
