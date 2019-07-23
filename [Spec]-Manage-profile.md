@@ -93,17 +93,19 @@ POST /profile/edit
 |-------------|----------------|--------|------|---|
 | Add | _token | string |  |  |
 | Add | password | string |  |  |
-| Add | retypePassword | string |  |  |
+| Add | newpassword | string |  |  |
+| Add | retypeNewPassword | string |  |  |
 | Add | birthday | date |  |  |
 | Add | avatar | file |  |  |
 
 ## Check list
 
-| avatar | password | retypepassword | birthday | phone | Expect |
-|---------|----------|----------------|----------|---------|-----------------------------------------------------------------------------------------|
-| Valid | Valid | Match | Valid | Any | redirect /profile |
-| Any | Any | Mismatch | Any | Any | add error on Item 4:Retyped Password must match with password. |
-| Invalid | Any | Any | Any | Any | generate error showed in Item 4: Avatar must be .png .jpeg image. |
-| Any | Invalid | Any | Any | Any | generate error showed in Item 4: Number of characters in password must between 8 and 15 |
-| Any | Any | Any | Any | Invalid | generate error showed in Item 4: All character in phone must be number. |
-
+| _token  	| old password 	| new password 	| retypePassword 	| birthday 	| avatar  	| Expect                                                                             	|
+|---------	|--------------	|--------------	|----------------	|----------	|---------	|------------------------------------------------------------------------------------	|
+| Invalid 	| Valid        	| any          	| any            	| any      	| any     	| Force logout. Then redirect to login                                               	|
+| Valid   	| Valid        	| Valid        	| Match          	| any      	| any     	| make request.                                                                      	|
+| Valid   	| Valid        	| Invalid      	| any            	| any      	| any     	| generate errors. The number of characters of password must between 8 and 15        	|
+| Valid   	| Valid        	| Valid        	| Mismatch       	| any      	| any     	| generate errors. Retype password must match with new password                      	|
+| Valid   	| Valid        	| Valid        	| Match          	| any      	| invalid 	| generate errors: "Avatar must be a jpg,png  files whose size is smaller than 10MB  	|
+| Valid   	| Valid        	| Empty        	| Empty          	| Empty    	| Empty   	| generate errors: "You must change at least 1 field.                                	|
+| Valid   	| Invalid      	| Any          	| Any            	| Any      	| Any     	| redirect back with error. Wrong password.                                          	|
