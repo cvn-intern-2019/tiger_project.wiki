@@ -98,12 +98,12 @@ POST /user/edit
 
 | Change Type | Parameters | Value | Note |
 |-------------|----------------|--------|------|
-| Add | csrfToken | String | Token prevent CSRF attack |
-| Add | fullname | String | Fullname of user |
-| Add | gender | Boolean | Gender of user (male: true, female: false) |
-| Add | email| String | Email of user | 
-| Add | phone | String | Phone number of user | 
-| Add | birthday | Date | Day of birth of user |
+| Update | csrfToken | String | Token prevent CSRF attack |
+| Update | fullname | String | Fullname of user |
+| Update | gender | Boolean | Gender of user (male: true, female: false) |
+| Update | email| String | Email of user | 
+| Update | phone | String | Phone number of user | 
+| Update | birthday | Date | Day of birth of user |
 
 ## Check list
 
