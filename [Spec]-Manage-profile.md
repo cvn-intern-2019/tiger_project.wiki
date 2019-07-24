@@ -92,11 +92,7 @@ Item 16. footer
 - **Data**
 Input of user.
 
-
 ### Parameters of request
-
-GET /user/edit
-
 POST /user/edit
 
 | Change Type | Parameters | Value | Note |
