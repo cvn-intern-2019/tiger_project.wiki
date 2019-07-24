@@ -116,4 +116,4 @@ POST /user/edit
 | **Valid**| Any | Any | _Empty_/**Invalid** | Any | Any | `Profile` page with `Edit` tab and error (email field) notify |
 | **Valid**| Any | Any | Any | _Empty_/**Invalid** | Any | `Profile` page with `Edit` tab and error (phone field) notify |
 | **Valid**| Any | Any | Any | Any |  _Empty_/**Invalid** | `Profile` page with `Edit` tab and error (birthday field) notify |
-| **Valid**| **Valid** | **Valid** | **Valid** | **Valid** | **Valid** | `Profile` page with `Edit` tab and successfully notify |
+| **Valid**| **Valid** | **Valid** | **Valid** | **Valid** | **Valid** | `Profile` page with `Profile` tab |
