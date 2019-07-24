@@ -49,7 +49,7 @@ GET /profile
 
 
 # Edit profile
-![image]((https://user-images.githubusercontent.com/23550412/61725359-debc6180-ad99-11e9-924c-9fe1680a3a14.png)
+![image](https://user-images.githubusercontent.com/23550412/61725359-debc6180-ad99-11e9-924c-9fe1680a3a14.png)
 
 ### Summary
 This is screen when user click on edit button(profile page). And now user can edit some personal infomation(email, phone, dob, image..)
@@ -87,39 +87,36 @@ Item 16. footer
 
 ## Internal specification
 ### Schema, data
-**Schema**
-
+- **Schema**
 “Users” collection
+- **Data**
+Input of user.
 
-**Data**
-
-Operations on “Users” collection
-FindById
-FindByIdAndUpdate()
 
 ### Parameters of request
 
-GET /profile/edit
+GET /user/edit
 
-POST /profile/edit
+POST /user/edit
 
-| Change Type | Parameters | Value | Note |  |
-|-------------|----------------|--------|------|---|
-| Add | _token | string |  |  |
-| Add | password | string |  |  |
-| Add | newpassword | string |  |  |
-| Add | retypeNewPassword | string |  |  |
-| Add | birthday | date |  |  |
-| Add | avatar | file |  |  |
+| Change Type | Parameters | Value | Note |
+|-------------|----------------|--------|------|
+| Add | csrfToken | String | Token prevent CSRF attack |
+| Add | fullname | String | Fullname of user |
+| Add | gender | Boolean | Gender of user (male: true, female: false) |
+| Add | email| String | Email of user | 
+| Add | phone | String | Phone number of user | 
+| Add | birthday | Date | Day of birth of user |
 
 ## Check list
 
-| _token  	| old password 	| new password 	| retypePassword 	| birthday 	| avatar  	| Expect                                                                             	|
-|---------	|--------------	|--------------	|----------------	|----------	|---------	|------------------------------------------------------------------------------------	|
-| Invalid 	| Valid        	| any          	| any            	| any      	| any     	| Force logout. Then redirect to login                                               	|
-| Valid   	| Valid        	| Valid        	| Match          	| any      	| any     	| make request.                                                                      	|
-| Valid   	| Valid        	| Invalid      	| any            	| any      	| any     	| generate errors. The number of characters of password must between 8 and 15        	|
-| Valid   	| Valid        	| Valid        	| Mismatch       	| any      	| any     	| generate errors. Retype password must match with new password                      	|
-| Valid   	| Valid        	| Valid        	| Match          	| any      	| invalid 	| generate errors: "Avatar must be a jpg,png  files whose size is smaller than 10MB  	|
-| Valid   	| Valid        	| Empty        	| Empty          	| Empty    	| Empty   	| generate errors: "You must change at least 1 field.                                	|
-| Valid   	| Invalid      	| Any          	| Any            	| Any      	| Any     	| redirect back with error. Wrong password.                                          	|
+| CSRF Token | Fullname | Gender | Email | Phone | Birthday | Expect |
+|-----|-----|-----|-----|-----|-----|-----|
+| _Empty_/**Invalid** | Any | Any | Any | Any | Any | `Profile` page with `Edit` tab and invalid session notify |
+| **Valid**| _Empty_ | _Empty_ | _Empty_ | _Empty_ | _Empty_ | `Profile` page with `Edit` tab and error (fullname field) notify |                                                                     	
+| **Valid**| _Empty_/**Invalid** | Any | Any | Any | Any | `Profile` page with `Edit` tab and error (fullname field) notify |
+| **Valid**| Any | _Empty_/**Invalid** | Any | Any | Any | `Profile` page with `Edit` tab and error (gender field) notify |
+| **Valid**| Any | Any | _Empty_/**Invalid** | Any | Any | `Profile` page with `Edit` tab and error (email field) notify |
+| **Valid**| Any | Any | Any | _Empty_/**Invalid** | Any | `Profile` page with `Edit` tab and error (phone field) notify |
+| **Valid**| Any | Any | Any | Any |  _Empty_/**Invalid** | `Profile` page with `Edit` tab and error (birthday field) notify |
+| **Valid**| **Valid** | **Valid** | **Valid** | **Valid** | **Valid** | `Profile` page with `Edit` tab and successfully notify |
