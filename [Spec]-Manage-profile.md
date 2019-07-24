@@ -87,10 +87,10 @@ Item 16. footer
 
 ## Internal specification
 ### Schema, data
-- **Schema**
-“Users” collection
-- **Data**
-Input of user.
+
+- **Schema:** Users
+
+- **Data:** Input of user
 
 ### Parameters of request
 
