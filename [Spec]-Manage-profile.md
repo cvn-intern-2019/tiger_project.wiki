@@ -93,6 +93,7 @@ Item 16. footer
 Input of user.
 
 ### Parameters of request
+
 POST /user/edit
 
 | Change Type | Parameters | Value | Note |
