@@ -57,14 +57,23 @@ GET /profile
 This is screen for logged in users edit their own profile. This screen is showed when user click on Edit tab from User page("/user/")
 
 **Item description**
+
 Item 17. Edit tab button
+
 Item 18. Error panel ( only appear when server response error)
+
 Item 19. Fullname input.
+
 Item 20. Phone number input
+
 Item 21. Birthday input
+
 Item 21. Email input
+
 Item 22. Gender
+
 Item 23. Submit Change button
+
 Item 24. Reset button
 
 **Operations**
@@ -79,6 +88,7 @@ Item 24. Reset button
   * If the update process is successful, you will be redirect to ‘/profile’.
 * When user click on Item 24, any changes will be discard
 ## Internal specification
+
 ### Schema, data
 
 - **Schema:** Users
@@ -86,6 +96,7 @@ Item 24. Reset button
 - **Data:** Input of user
 
 ## Internal specification
+
 ### Schema, data
 
 - **Schema:** Users
