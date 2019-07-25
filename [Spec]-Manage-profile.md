@@ -1,7 +1,7 @@
 # Specification
 
 # View profile
-![image](https://user-images.githubusercontent.com/51875768/61697486-8cf7e500-ad61-11e9-9f04-8f350923254e.png)
+![image](https://user-images.githubusercontent.com/51875768/61841902-82a02d00-aec0-11e9-87a2-ec67b8f7c5f6.png)
 ## Summary
 When a logged in user accesses url '/profile', server will get id from request session. Then searching for information from database and render the page.It contains basic personal infomation
 
@@ -13,16 +13,17 @@ In this screen, you can view you register information. For user's security, pass
 * Item 2 : Personal profile button
 * Item 3 : History of personal account button
 * Item 4 : Logout button
-* Item 5 : Avatar
-* Item 6 : Username
-* Item 7 : Email
-* Item 8 : Phone
-* Item 9 : DOB
-* Item 10 : Password
-* Item 11 : Edit info button
-* Item 12 : Footer
-* Item 13 : Notifications friends request
-* Item 14 : List friends request
+* Item 5 : Notifications friend's request
+* Item 6 : List friend's request
+* Item 7 : Button change avatar
+* Item 8 : Avatar
+* Item 9 : Field username
+* Item 10 : Tab profile
+* Item 11 : Field fullname
+* Item 12 : Field birthday
+* Item 13 : Field gender
+* Item 14 : Field phone
+* Item 15 : Field email
 
 **Operations**
 
@@ -30,7 +31,8 @@ In this screen, you can view you register information. For user's security, pass
 * Item 2 : User profile page will be shown
 * Item 3 : History of rounds participated in
 * Item 4 : User will be logout, login page will be shown
-* Item 11 : User can edit personal info(Redirect to edit profile) 
+* Item 5 : Notification friend's request show list friend's on item 6
+* Item 7 : Click button change avatar to choose another image 
 
 ## Internal specification
 ### Schema, data
