@@ -51,41 +51,39 @@ GET /profile
 
 
 # Edit profile
-![image](https://user-images.githubusercontent.com/23550412/61725359-debc6180-ad99-11e9-924c-9fe1680a3a14.png)
+![image](https://user-images.githubusercontent.com/23550412/61842561-d7dd3e00-aec2-11e9-9183-d1645739e081.png)
 
 ### Summary
-This is screen when user click on edit button(profile page). And now user can edit some personal infomation(email, phone, dob, image..)
+This is screen for logged in users edit their own profile. This screen is showed when user click on Edit tab from User page("/user/")
 
 **Item description**
-Item 1. User actions dropdown
-Item 2. View profile option
-Item 3. View history option
-Item 4. Sign out option
-Item 5. Avatar area
-Item 6. Username
-Item 7. Email
-Item 8. Phone
-Item 9. Birthday
-Item 10 Current password input
-Item 10 New password input
-Item 12 Retype new password input
-Item 13 Apply change button
-Item 14 change image button.(only appear when hovering at Item 5 
-Item 15 error panel.( only appear when having errors.
-Item 16. footer
+Item 17. Edit tab button
+Item 18. Error panel ( only appear when server response error)
+Item 19. Fullname input.
+Item 20. Phone number input
+Item 21. Birthday input
+Item 21. Email input
+Item 22. Gender
+Item 23. Submit Change button
+Item 24. Reset button
 
 **Operations**
 
-* When user click on Item 14, user will choose avatar from his PC, and Item 14 will be updated
-* When user change any input(8,9,10,,11,12,13)
+* When user change any input(19,20,21,,22)
   * Phone: must contains number only. If not, browser will announce error 
   * Birthday: is a date
-  * Current password: required. If not browser will announce error by itself.
-  * New Password: must be a string contains 8 to 15 characters. If not, browser will announce error on 
-  * Retype password: this input only appear when user change on Password input. Value of this input must match with password input. If not, browser will announce error 
-* When user click on Item 13,if there is no errors, all inputs  will be submit. 
+  * Fullname: required. If not browser will announce error by itself.
+  * Gender: true or false
+* When user click on Item 23,if there is no errors, all inputs  will be submit. 
   * If there is any error new info, redirect back with errors.
   * If the update process is successful, you will be redirect to ‘/profile’.
+* When user click on Item 24, any changes will be discard
+## Internal specification
+### Schema, data
+
+- **Schema:** Users
+
+- **Data:** Input of user
 
 ## Internal specification
 ### Schema, data
