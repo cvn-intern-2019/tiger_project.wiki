@@ -61,6 +61,7 @@ This is screen for logged in users edit their own profile. This screen is showed
 * Item 18. Gender radio button
 * Item 19. Submit change button
 * Item 20. Reset button
+
 **Operations**
 
 * When user change any input(15,16,17,18)
