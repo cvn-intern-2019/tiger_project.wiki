@@ -230,6 +230,7 @@ POST /user/password/update
 
 | csrfToken | Current password | New password | Confirm password | Expected |
 |-----------|------------------|--------------|------------------|----------|
+| match| empty | empty | empty | Generate eror: "The current password is wrong!" |
 | match| match| valid| match | Update to database and redirect to /profile |
 | Mismatch  | any | any | any | Generate error: "Session is invalid" |
 | any | mismatch | any | any | Generate eror: "The current password is wrong!"|
