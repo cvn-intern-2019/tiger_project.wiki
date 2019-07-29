@@ -1,7 +1,7 @@
 # Specification
 
 # View profile
-![image](https://user-images.githubusercontent.com/51875768/61841902-82a02d00-aec0-11e9-87a2-ec67b8f7c5f6.png)
+![image](https://user-images.githubusercontent.com/51875768/62025702-282a0800-b203-11e9-8e1e-02f8a78ebda2.png)
 ## Summary
 When a logged in user accesses url '/profile', server will get id from request session. Then searching for information from database and render the page.It contains basic personal infomation
 
@@ -11,28 +11,23 @@ In this screen, you can view you register information. For user's security, pass
 
 * Item 1 : User's account(dropdown button)
 * Item 2 : Personal profile button
-* Item 3 : History of personal account button
-* Item 4 : Logout button
-* Item 5 : Notifications friend's request
-* Item 6 : List friend's request
-* Item 7 : Button change avatar
-* Item 8 : Avatar
-* Item 9 : Field username
-* Item 10 : Tab profile
-* Item 11 : Field fullname
-* Item 12 : Field birthday
-* Item 13 : Field gender
-* Item 14 : Field phone
-* Item 15 : Field email
+* Item 3 : Logout button
+* Item 4 : Avatar
+* Item 5 : Button change avatar
+* Item 6 : Field username
+* Item 7 : Tab profile
+* Item 8 : Field fullname
+* Item 9 : Field birthday
+* Item 10 : Field gender
+* Item 11 : Field phone
+* Item 12 : Field email
 
 **Operations**
 
-* Item 1 : A dropdown will be shown(item 2,3,4)
+* Item 1 : A dropdown will be shown(item 2,3)
 * Item 2 : User profile page will be shown
-* Item 3 : History of rounds participated in
-* Item 4 : User will be logout, login page will be shown
-* Item 5 : Notification friend's request show list friend's on item 6
-* Item 7 : Click button change avatar to choose another image 
+* Item 3 : User will be logout, login page will be shown
+* Item 5 : Click button change avatar to choose another images 
 
 ## Internal specification
 ### Schema, data
@@ -51,42 +46,32 @@ GET /profile
 
 
 # Edit profile
-![image](https://user-images.githubusercontent.com/23550412/61842561-d7dd3e00-aec2-11e9-9183-d1645739e081.png)
+![image](https://user-images.githubusercontent.com/51875768/62026114-3cbad000-b204-11e9-9e45-dac0409be5a2.png)
 
 ### Summary
 This is screen for logged in users edit their own profile. This screen is showed when user click on Edit tab from User page("/user/")
 
 **Item description**
 
-Item 17. Edit tab button
-
-Item 18. Error panel ( only appear when server response error)
-
-Item 19. Fullname input.
-
-Item 20. Phone number input
-
-Item 21. Birthday input
-
-Item 21. Email input
-
-Item 22. Gender
-
-Item 23. Submit Change button
-
-Item 24. Reset button
-
+* Item 13. Edit tab button
+* Item 14. Error panel ( only appear when server response error)
+* Item 15. Fullname input.
+* Item 16. Phone number input
+* Item 17. Birthday input
+* Item 18. Gender radio button
+* Item 19. Submit change button
+* Item 20. Reset button
 **Operations**
 
-* When user change any input(19,20,21,,22)
+* When user change any input(15,16,17,18)
   * Phone: must contains number only. If not, browser will announce error 
   * Birthday: is a date
   * Fullname: required. If not browser will announce error by itself.
   * Gender: true or false
-* When user click on Item 23,if there is no errors, all inputs  will be submit. 
+* When user click on Item 19,if there is no errors, all inputs  will be submit. 
   * If there is any error new info, redirect back with errors.
   * If the update process is successful, you will be redirect to ‘/profile’.
-* When user click on Item 24, any changes will be discard
+* When user click on Item 20, any changes will be discard
 ## Internal specification
 
 ### Schema, data
