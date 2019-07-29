@@ -230,7 +230,7 @@ POST /user/password/update
 
 | csrfToken | Current password | New password | Confirm password | Expected |
 |-----------|------------------|--------------|------------------|----------|
-| match| match| valid| match | Save database and redirect to /profile |
+| match| match| valid| match | Update to database and redirect to /profile |
 | Mismatch  | any | any | any | Generate error: "Session is invalid" |
 | any | mismatch | any | any | Generate eror: "The current password is wrong!"|
 | any | any | invalid | any | Generate eror: "Number of characters in passwords must between 5 and 20"|
