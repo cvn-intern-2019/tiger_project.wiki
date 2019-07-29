@@ -29,7 +29,7 @@ var log = (req,res,next)=>{
 app.use(log);
 ```
 
-### Route middleware: this middleware will be run on a specified middleware.
+### Route middleware: this middleware will be run on a specified route group.
 To regist route middleware:
 
 ```
@@ -62,8 +62,8 @@ app.use(function(err, req, res, next) {
   res.render('error');
 });
 ```
-###Built-in middleware:middlewares that are already available in express. 
-###Third party middleware
+### Built-in middleware:middlewares that are already available in express. 
+### Third party middleware
 
 ##Serving static files
 You can use the express.static middleware to serve static files, including your images, CSS and JavaScript.
