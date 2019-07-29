@@ -181,3 +181,69 @@ POST /user/edit
 | **Valid**| Any | Any | Any | Any |  _Empty_/**Invalid** | `Profile` page with `Edit` tab and error (birthday field) notify |
 | **Valid**| **Valid** | **Valid** | **Valid** | **Valid** | **Valid** | `Profile` page with `Profile` tab |
 
+# Change password
+![image](https://user-images.githubusercontent.com/23550412/62026914-8f958700-b206-11e9-9f9f-1d1b6f948167.png)
+
+### Summary
+This is screen for logged in user to change their own password.
+
+**Item description**
+
+* Item 22: Change Password tab
+* Item 23: Errors panel.
+* Item 24: Current password input
+* Item 25: New password input
+* Item 26: Confirm password input
+* Item 27: Save password button
+* Item 28: Reset password button
+
+**Operations**
+
+* When user change any input(24,25,26)
+  * Current password: must match with password saved in the database.
+  * New password: number of characters in password must between 5 and 20 characters.
+  * Confirm password: must match with new password.
+* When user click on Item 27
+  * If there is no errors, new password will be saved and redirect to /user
+  * If there is any erro, send back error contents to browser and update Item 23.
+* When user click on Item 28, any changes will be discard
+## Internal specification
+
+### Schema, data
+
+- **Schema:** Users
+
+- **Data:** Input of user
+
+## Internal specification
+
+### Schema, data
+
+- **Schema:** Users
+
+- **Data:** Input of user
+
+### Parameters of request
+
+POST /user/password/update
+
+| Change Type | Parameters | Value | Note |
+|-------------|----------------|--------|------|
+| Update | csrfToken | String | Token prevent CSRF attack |
+| Update| currentpassword| String | Current password |
+| Add| | newpassword| String | New password |
+| Add| | confirmpassword| String | Comfirm new password |
+
+## Check list
+
+| csrfToken | Current password | New password | Confirm password | Expected |
+|-----------|------------------|--------------|------------------|----------|
+| match| match| valid| match | Save database and redirect to /profile |
+| Mismatch  | any | any | any | Generate error: "Session is invalid" |
+| any | mismatch | any | any | Generate eror: "The current password is wrong!"|
+| any | any | invalid | any | Generate eror: "Number of characters in passwords must between 5 and 20"|
+| any | any | any| mismatch | Generate eror: "Your new password and comfirm password mismatch!"|
+| any | any | match with current password | match with new password | Generate eror: "The new password is not the same as the old password!"|
+
+
+
