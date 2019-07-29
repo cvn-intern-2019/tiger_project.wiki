@@ -215,14 +215,6 @@ This is screen for logged in user to change their own password.
 
 - **Data:** Input of user
 
-## Internal specification
-
-### Schema, data
-
-- **Schema:** Users
-
-- **Data:** Input of user
-
 ### Parameters of request
 
 POST /user/password/update
