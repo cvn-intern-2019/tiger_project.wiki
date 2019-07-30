@@ -8,12 +8,14 @@
     - [PassportJS](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BResearch-docs%5D-PassportJS-middleware-for-NodeJS)
   - **Specification**
     - [Login/Register page](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpecs%5D-Login-&-Register-page)
-    - [Manage Profile](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpec%5D-Manage-profile)
     - [Log out](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpecs%5D-Log-out)
+    - [Manage Profile](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpec%5D-Manage-profile)
+    - [View another user profile and send add friend request](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpecs%5D-View-another-user-profile-and-send-add-friend-request)
     - [Enter Lounge](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpecs%5D-Enter-Lounge)
     - [Create Room](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpecs%5D-Create-Room)
+    - [Play Game](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpecs%5D-Play-game)
     - [View Playing History](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpecs%5D-View-Playing-History)
-    - [View another user profile and send add friend request](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpecs%5D-View-another-user-profile-and-send-add-friend-request)
+
 
 - **Initialize**
 - **Database**
