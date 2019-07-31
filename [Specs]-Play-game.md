@@ -48,6 +48,7 @@ Pharse night
 * Item 18 : Result notification
 
 Begin of day pharse : show player died by wolfs
+
 End of day pharse : show player died by votes
 
 ### Operations
