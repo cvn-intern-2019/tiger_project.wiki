@@ -10,19 +10,19 @@ Pharse day
 ![image](https://user-images.githubusercontent.com/32201095/62112871-c7233280-b2dd-11e9-91d0-ab50c0eb4817.png)
 
 ## Summary
-Phase night is screen when room owner starts game, players will be random one of character.
+Pharse night is screen when room owner starts game, players will be random one of character.
 When round starts, it means players will go to sleep (phase night begin)
-After phase night finish, phase day will be begin. After default time (phase day's time) result will be shown like that 
+After pharse night finish, pharse day will be begin. After default time (phase day's time) result will be shown like that 
 
  ![image](https://user-images.githubusercontent.com/32201095/62112914-d7d3a880-b2dd-11e9-9e0c-fae47982fe40.png)
 
 ### Item descriptions
 * Item 1 : Title of website
 * Item 2 : Leave room button
-* Item 3 : Current phase : Night
-It will be hide if current phase is Day
-* Item 4 : Current phase : Day
-It will be hide if current phase is Night
+* Item 3 : Current pharse : Night
+It will be hide if current pharse is Day
+* Item 4 : Current pharse : Day
+It will be hide if current pharse is Night
 * Item 5 : Username of owner account 
 * Item 6 : Avatar of player
 * Item 7 : Button contain player's username
@@ -35,11 +35,11 @@ It will be disable if this player died
 * Item 13 : Name of active character
 * Item 14 : Description for players at this time 
 
-Phase day       
+Pharse day       
   *  Discuss (chat) to find the wolf to kill them (vote)
   *  After players chosen give the justification,players will vote again
 
-Phase night
+Pharse night
   *  Describe about each character's rule
 
 * Item 15 : Website footer
@@ -47,8 +47,8 @@ Phase night
 * Item 17 : Player died
 * Item 18 : Result notification
 
-Begin of day phase : show player died by wolfs
-End of day phase : show player died by votes
+Begin of day pharse : show player died by wolfs
+End of day pharse : show player died by votes
 
 ### Operations
 * Item 1 : Player will be out of this round and move to lounge page (Home page)
@@ -61,11 +61,11 @@ End of day phase : show player died by votes
   *  Profile : move to user's profile and out of this round
 * Item 7 : 
 
-Phase day       
+Pharse day       
   *  Total votes of this player will be increase 
 
-If end of this phase, player has max votes, this player will died
-Phase night : It depend on each individual function of character
+If end of this pharse, player has max votes, this player will died
+Pharse night : It depend on each individual function of character
 
  * Wolf : Players will be die
  * Width: Players will be die/save
@@ -74,7 +74,7 @@ Phase night : It depend on each individual function of character
 
 * Item 9 : Player can see all message of players
 * Item 10 : Player can text message for one of players
-* Item 11 : Player can choose type of chat (all/ username) 
+* Item 11 : Player can choose type of chat (all/username) 
 
 ![image](https://user-images.githubusercontent.com/32201095/62117586-66e4be80-b2e6-11e9-8e99-74240e25816f.png)
 
