@@ -17,7 +17,7 @@ Beside, user can enter the ID's room to find the fixed room
 * Item 9 : Join button
 
 ### Operations
-* Item 1: User can manage profile/logout 
+* Item 1 : User can manage profile/logout 
 * Item 2 : Create new room
   * Waiting room screen will be shown with the default setting(number of player & character).
   * In this time, room is available to join, user also setting number of player
@@ -42,11 +42,6 @@ FindAndModify({user_information})
 ### List
 * GET /lounge
 
-| Change type   |      Parameters     |  Value   | Note                          |
-|---------------|:-------------------:|---------:|------------------------------:|
-| Add           |  Search             | String   |      ID's room                |
-| Add           |  Page               | Integer  |      Page number              |
-
 * GET /profile
 
 | Change type   |      Parameters     |  Value   | Note                          |
@@ -62,7 +57,7 @@ FindAndModify({user_information})
 | Change type   |      Parameters     |  Value   | Note                          |
 |---------------|:-------------------:|---------:|------------------------------:|
 | Add           | username            | String   |      new username             |
-                           ...
+| Update        | csrfToken           | String   | Token prevent CSRF attack     |                        
 # Restriction
 None
 # Checklist
