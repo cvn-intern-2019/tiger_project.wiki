@@ -47,6 +47,7 @@ FindAndModify({user_information})
 | Change type   |      Parameters     |  Value   | Note                          |
 |---------------|:-------------------:|---------:|------------------------------:|
 | Add           |  User's ID          | String   |      ID of user               |
+* GET /viewHistory
 * GET /waitingRoom
 
 | Change type   |      Parameters     |  Value   | Note                          |
