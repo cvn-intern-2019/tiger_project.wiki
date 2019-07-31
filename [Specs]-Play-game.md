@@ -37,7 +37,7 @@ It will be disable if this player died
 
 Pharse day       
   *  Discuss (chat) to find the wolf to kill them (vote)
-  *  After players chosen give the justification,players will vote again
+  *  After players chosen give the justification, players will vote again
 
 Pharse night
   *  Describe about each character's rule
