@@ -1,11 +1,11 @@
 # Specification
 ## Prototype
 
-Phase night
+Pharse night
 ***
 ![image](https://user-images.githubusercontent.com/32201095/62112818-af4bae80-b2dd-11e9-9408-2e6bfaf14766.png)
 
-Phase day
+Pharse day
 ***
 ![image](https://user-images.githubusercontent.com/32201095/62112871-c7233280-b2dd-11e9-91d0-ab50c0eb4817.png)
 
