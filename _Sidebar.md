@@ -16,4 +16,4 @@
     - [Play Game](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpecs%5D-Play-game)
     - [View Playing History](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpecs%5D-View-Playing-History)
 - **Initialize**
-- **Database**
+- [**Database**](https://github.com/cvn-intern-2019/tiger_project/wiki/Database)https://github.com/cvn-intern-2019/tiger_project/wiki/Database
