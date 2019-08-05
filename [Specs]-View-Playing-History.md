@@ -1,5 +1,5 @@
 # Specification
-## Prototype
+## Prototype (Mock-up)
 ![](https://i.imgur.com/2XomG85.png)
 ## Summary
 This is screen allow player view playing history after login successfully.
