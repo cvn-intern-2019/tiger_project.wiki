@@ -15,5 +15,5 @@
     - [Create Room](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpecs%5D-Create-Room)
     - [Play Game](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpecs%5D-Play-game)
     - [View Playing History](https://github.com/cvn-intern-2019/tiger_project/wiki/%5BSpecs%5D-View-Playing-History)
-- **Initialize**
+- [**Initialize**](https://github.com/cvn-intern-2019/tiger_project/wiki/Initialize)
 - [**Database**](https://github.com/cvn-intern-2019/tiger_project/wiki/Database)
