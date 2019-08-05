@@ -36,6 +36,7 @@ This table stores values of user. Each user includes:
 * friendId: user _id of friends.
 ## Character
 ```
+
 name: { type: String, required: true, max: 20, min: 1 },
 
 describe: { type: String, required: false, max: 100, min: 1 },
