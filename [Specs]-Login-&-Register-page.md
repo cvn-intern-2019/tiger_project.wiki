@@ -92,16 +92,17 @@ Updating...
 | **Valid** | **Mismatch** | `Login` page with mismatch notification |
 | **Valid** | **Match** | Redirect to `Lounge page` |
 ## Register
-| Username | Email | Password | Confirm password | Expectation response |
-|---|---|---|---|---|
-| _Empty_ | _Empty_ | _Empty_| _Empty_ | `Register` form with `invalid username` notification | 
-| _Empty_ | Any | Any | Any | `Register` form with `invalid username` notification |
-| Any | _Empty_ | Any | Any | `Register` form with `invalid email` notification |
-| Any | Any | _Empty_ | Any | `Register` form with `invalid password` notification |
-| Any | Any | Any | _Empty_ | `Register` form with `invalid password` notification |
-| **Invalid** | Any | Any | Any | `Register` form with wrong format notification |
-| Any | **Invalid** | Any | Any | `Register` form with wrong format notification |
-| Any | Any | **Invalid** | Any | `Register` form with wrong format notification |
-| Any | Any | Any | **Invalid** | `Register` form with wrong format notification |
-| **Valid** | **Valid** | **Valid** | **Mismatch** | `Register` page with mismatch notification |
-| **Valid** | **Valid** | **Match** | **Match** | `Register` form with `successful` notification |
+| Username | Email | Password | Confirm password | Captcha | Expectation response |
+|---|---|---|---|---|---|
+| _Empty_ | _Empty_ | _Empty_| _Empty_ |Empty| `Register` form with `No catcha token in request. Please refresh the page.` notification | 
+| Any| Any | Any | Any |Invalid | `Register` form with `Captcha is invalid. Please refresh page.` notification |
+| _Empty_ | Any | Any | Any | Any | `Register` form with `invalid username` notification |
+| Any | _Empty_ | Any | Any | Any |`Register` form with `invalid email` notification |
+| Any | Any | _Empty_ | Any | Any |`Register` form with `invalid password` notification |
+| Any | Any | Any | _Empty_ | Any |`Register` form with `invalid password` notification |
+| **Invalid** | Any | Any | Any | Any |`Register` form with wrong format notification |
+| Any | **Invalid** | Any | Any | Any |`Register` form with wrong format notification |
+| Any | Any | **Invalid** | Any | Any |`Register` form with wrong format notification |
+| Any | Any | Any | **Invalid** | Any |`Register` form with wrong format notification |
+| **Valid** | **Valid** | **Valid** | **Mismatch** | Any |`Register` page with mismatch notification |
+| **Valid** | **Valid** | **Match** | **Match** | Any |`Register` form with `successful` notification |
