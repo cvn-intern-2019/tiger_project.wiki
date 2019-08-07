@@ -30,5 +30,3 @@ Collection "History"
 ## Parameters of request
 ### List 
 * GET/view_history
-# Restriction 
-# Checklist 
