@@ -1,5 +1,5 @@
 # Class Diagram
-![image](https://user-images.githubusercontent.com/51875768/62590131-9488c380-b8f5-11e9-9809-5f9519010f1e.png)
+![image](https://user-images.githubusercontent.com/51875768/62604450-4dfd8e00-b922-11e9-9e12-54f2516c2be7.png)
 
 # Tables
 ## User
