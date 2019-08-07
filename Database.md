@@ -63,17 +63,22 @@ timeFinish: { type: Date, required: true },
 result: { type: Number, required: true, enum: [0, 1] },
 
 players: [
-     {
-       playerId: { type: Schema.Types.ObjectId, ref: "User", required: false },
-       characterId: {
-         type: Schema.Types.ObjectId,
-         ref: "Character",
-         required: true
-       }
-     }
-   ],
-
-details: { type: String, required: false }
+    {
+      username: { type: String, required: false },
+      character: { type: String, required: false },
+      _id: false
+    }
+  ],
+details: [
+    {
+      date: { type: Number, min: 1, required: false },
+      pharse: { type: Number, enum: [0, 1], required: false },
+      voter: { type: String, required: false },
+      victim: { type: String, required: false },
+      saveResult: { type: String, require: false, default: undefined },
+      _id: false
+    }
+]
 
 ```
 ### Description
@@ -81,8 +86,8 @@ This table stores values of history. Each history includes:
 * timeStart: time start game of account.
 * timeFinish: time finish game of account.
 * results: 0 is werewolf win, 1 is villager win, -1 is draw.
-* players: save id user and id character.
-* details: view detail history playing game.
+* players: id user and id character.
+* details: view detail history playing game includes date, pharse, voter, victim, saveResult.
 ## Invitation
 ```
 
