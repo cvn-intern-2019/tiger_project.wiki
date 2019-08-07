@@ -1,5 +1,5 @@
 # Requirements
-* Database: MongoDB
+* Database: MongoDB and download MongoDB Server `https://www.mongodb.com/download-center/community`
 * NodeJS platform: `https://nodejs.org/en/download/`
 * Tool support (Visual Studio Code): `https://code.visualstudio.com/download`
 
