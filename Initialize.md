@@ -14,7 +14,7 @@
 # Build project and run server
 ### Build project
 
-`npm run build` or `npx webpack -w`
+`npm run build` or `npx webpack`
 ### Run server
 
 `npm start`
