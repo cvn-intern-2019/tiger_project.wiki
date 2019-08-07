@@ -22,14 +22,23 @@ When user click on item 1 will display table play history include:
 
 ![image](https://user-images.githubusercontent.com/51875768/62600977-784b4d80-b91a-11e9-9f6c-e31589c4b4b4.png)
   Item 1: Label werewolf win or villager win.
+
   Item 2: Roles includes player is the character.
+
   Item 3: Event details includes date, pharse and event.
+
   Item 4: Numerical order field.
+
   Item 5: Player field.
+
   Item 6: Character field.
+
   Item 7: Date field.
+
   Item 8: Pharse field (Day and Night).
+
   Item 9: Event occurred field.
+
 # Internal specification
 ## Schema, data
 Collection "History"
